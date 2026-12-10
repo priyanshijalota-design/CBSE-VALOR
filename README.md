@@ -8,7 +8,6 @@ CBSE VALOR: ASCENSION — Class 10 Board RPG</title>
 <meta name="google-site-verification" content="5DrGSSmc8g8vuJEraJf3OjsNYn6rjIocRwViOOdANRw" />
     <meta name="description" content="CBSE VALOR: ASCENSION is an interactive Class 10 Board RPG with PYQ battles, NCERT notes, flashcards, and 3D heroes." />
 <meta name="robots" content="index, follow" />
-</head>
     <style>
         /* =========================================================================
            1. DESIGN TOKENS & CYBERPUNK-TACTICAL THEME
