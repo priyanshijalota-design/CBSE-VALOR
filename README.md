@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title><meta name="description" content="CBSE VALOR: ASCENSION — An interactive Class 10 Board RPG to master CBSE Science, Maths, and Social Science through tactical quests." />
-<meta name="robots" content="index, follow" />
+    <title>
 CBSE VALOR: ASCENSION — Class 10 Board RPG</title>
     <meta name="description" content="CBSE VALOR: ASCENSION is an interactive Class 10 Board RPG with PYQ battles, NCERT notes, flashcards, and 3D heroes." />
 <meta name="robots" content="index, follow" />
