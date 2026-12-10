@@ -36,6 +36,7 @@ CBSE VALOR: ASCENSION — Class 10 Board RPG</title>
             padding: 0;
         }
 
+<meta name="google-site-verification" content="5DrGSSmc8g8vuJEraJf3OjsNYn6rjIocRwViOOdANRw" />
         html, body {
             min-height: 100%;
             background-color: var(--bg-void);
